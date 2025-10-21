@@ -1,0 +1,154 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury Villa with Ocean View",
+    "price": 1250000,
+    "location": "Miami Beach, FL",
+    "type": "Villa",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 4500,
+    "description": "Stunning luxury villa with breathtaking ocean views, infinity pool, and private beach access. Features modern architecture, smart home technology, and premium finishes throughout.",
+    "featured": true,
+    "images": [
+      "https://images.pexels.com/photos/1732414/pexels-photo-1732414.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "features": ["Ocean View", "Private Pool", "Smart Home", "Beach Access", "Garage"],
+    "coordinates": { "lat": 25.7617, "lng": -80.1918 }
+  },
+  {
+    "id": 2,
+    "title": "Modern Downtown Apartment",
+    "price": 450000,
+    "location": "New York, NY",
+    "type": "Apartment",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1200,
+    "description": "Contemporary apartment in the heart of downtown with floor-to-ceiling windows, hardwood floors, and top-of-the-line appliances. Walking distance to restaurants and shops.",
+    "featured": true,
+    "images": [
+      "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/2747901/pexels-photo-2747901.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "features": ["City View", "Hardwood Floors", "Modern Kitchen", "Gym Access", "Concierge"],
+    "coordinates": { "lat": 40.7128, "lng": -74.0060 }
+  },
+  {
+    "id": 3,
+    "title": "Spacious Family House",
+    "price": 725000,
+    "location": "Austin, TX",
+    "type": "House",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 3200,
+    "description": "Beautiful family home with open floor plan, gourmet kitchen, and large backyard. Perfect for entertaining with covered patio and outdoor kitchen.",
+    "featured": true,
+    "images": [
+      "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/1571468/pexels-photo-1571468.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "features": ["Large Yard", "Modern Kitchen", "Patio", "2-Car Garage", "Storage"],
+    "coordinates": { "lat": 30.2672, "lng": -97.7431 }
+  },
+  {
+    "id": 4,
+    "title": "Charming Cottage Retreat",
+    "price": 385000,
+    "location": "Portland, OR",
+    "type": "Cottage",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1800,
+    "description": "Cozy cottage nestled in a quiet neighborhood with mature trees and landscaped gardens. Features vintage charm with modern updates.",
+    "featured": false,
+    "images": [
+      "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/1438832/pexels-photo-1438832.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "features": ["Garden", "Fireplace", "Updated Kitchen", "Wood Floors", "Basement"],
+    "coordinates": { "lat": 45.5152, "lng": -122.6784 }
+  },
+  {
+    "id": 5,
+    "title": "Penthouse with City Views",
+    "price": 2100000,
+    "location": "San Francisco, CA",
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 2800,
+    "description": "Luxurious penthouse with panoramic city and bay views. Features high-end finishes, private terrace, and building amenities including rooftop pool.",
+    "featured": true,
+    "images": [
+      "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/2581922/pexels-photo-2581922.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/1669799/pexels-photo-1669799.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "features": ["Panoramic Views", "Private Terrace", "Rooftop Pool", "Concierge", "Valet Parking"],
+    "coordinates": { "lat": 37.7749, "lng": -122.4194 }
+  },
+  {
+    "id": 6,
+    "title": "Ranch Style Estate",
+    "price": 950000,
+    "location": "Denver, CO",
+    "type": "House",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 3800,
+    "description": "Sprawling ranch-style home on 2 acres with mountain views. Features open concept living, custom finishes, and extensive outdoor living spaces.",
+    "featured": false,
+    "images": [
+      "https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/1029599/pexels-photo-1029599.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/280222/pexels-photo-280222.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "features": ["Mountain View", "2 Acres", "3-Car Garage", "Gourmet Kitchen", "Fire Pit"],
+    "coordinates": { "lat": 39.7392, "lng": -104.9903 }
+  },
+  {
+    "id": 7,
+    "title": "Urban Loft Studio",
+    "price": 295000,
+    "location": "Seattle, WA",
+    "type": "Loft",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 850,
+    "description": "Industrial chic loft in converted warehouse. Exposed brick, high ceilings, and large windows create the perfect urban living space.",
+    "featured": false,
+    "images": [
+      "https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/2227832/pexels-photo-2227832.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/1571453/pexels-photo-1571453.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "features": ["Exposed Brick", "High Ceilings", "Industrial Style", "Downtown Location", "Pet Friendly"],
+    "coordinates": { "lat": 47.6062, "lng": -122.3321 }
+  },
+  {
+    "id": 8,
+    "title": "Beachfront Condo",
+    "price": 875000,
+    "location": "San Diego, CA",
+    "type": "Condo",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1900,
+    "description": "Direct beachfront condo with stunning ocean views from every room. Features open living space, private balcony, and resort-style amenities.",
+    "featured": true,
+    "images": [
+      "https://images.pexels.com/photos/1001965/pexels-photo-1001965.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/2119714/pexels-photo-2119714.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/2467285/pexels-photo-2467285.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "features": ["Beachfront", "Ocean View", "Pool Access", "Gym", "Security"],
+    "coordinates": { "lat": 32.7157, "lng": -117.1611 }
+  }
+]

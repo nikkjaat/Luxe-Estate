@@ -1,0 +1,55 @@
+.button {
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.primary {
+  background: linear-gradient(135deg, #0066cc, #004d99);
+  color: white;
+}
+
+.primary:hover {
+  background: linear-gradient(135deg, #0052a3, #003d7a);
+}
+
+.secondary {
+  background: white;
+  color: #0066cc;
+  border: 2px solid #0066cc;
+}
+
+.secondary:hover {
+  background: #0066cc;
+  color: white;
+}
+
+.outline {
+  background: transparent;
+  color: #333;
+  border: 2px solid #ddd;
+}
+
+.outline:hover {
+  background: #f8f8f8;
+  border-color: #0066cc;
+  color: #0066cc;
+}
